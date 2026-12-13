@@ -1,7 +1,7 @@
 ---
-title: "Bolusmjak, pioneer-romdump: a Pioneer ROM filmed off the display"
+title: "pioneer-romdump: a Pioneer ROM filmed off the display"
 type: source
-authors: ["Mark Bolusmjak"]
+authors: [pioneer-romdump contributors]
 year: 2026
 raw: "https://github.com/z5h/pioneer-romdump"
 status: skimmed
@@ -9,7 +9,7 @@ tags: [pioneer, rom, lewis, lcd]
 models: [17bii]
 ---
 
-# Bolusmjak, pioneer-romdump: a Pioneer ROM filmed off the display
+# pioneer-romdump: a Pioneer ROM filmed off the display
 
 A public repository (MIT, 2026) with a way to read the ROM out of a
 high-end Pioneer that needs no HP 48 and no infrared receiver: the

@@ -91,7 +91,7 @@ Catalog of every wiki page, one line each. Updated on every ingest.
 - [[sources/memory49-sousa]] — Sousa, HP49 Memory Explained v1.00 (digested)
 - [[sources/palmtop-paper]] — The HP Palmtop Paper: articles on the serial cable, IR, Filer remote links, Kermit server, HP support notes (web, digested)
 - [[sources/palmtops-faq]] — Cochran, comp.sys.palmtops HP100LX FAQ (1996): hardware, ROM versions, cable, highest serial speed (web, digested)
-- [[sources/pioneer-romdump]] — Bolusmjak, pioneer-romdump: a Pioneer's ROM drawn on its display and filmed with a phone, tested on one English 17BII (web, skimmed)
+- [[sources/pioneer-romdump]] — pioneer-romdump: a Pioneer's ROM drawn on its display and filmed with a phone, tested on one English 17BII (web, skimmed)
 - [[sources/pioneers-rom-dumping]] — Mesquita, HP Pioneers ROM Dumping compilation: IR dumps of 17B/17BII/27S/42S and 28C/S into an HP 48 (web, skimmed)
 - [[sources/sasm-reference]] — HP SASM Reference (Saturn assembler manual, HTML) (skimmed)
 - [[sources/rplman]] — RPLMAN, HP's RPL manual: object bodies, chapter 3 (skimmed)

@@ -32,7 +32,9 @@ frontmatter, tags, links, moves, lint. Run it from the repository root;
 rewrites links). Create pages with `hyalo new --type <type> --file
 <dir>/<name>.md` (it scaffolds the type's required frontmatter from
 `.hyalo.toml`), or with Write for a file no `.hyalo.toml` type covers.
-Never Write over an existing page: `hyalo new` refuses one on purpose, so
+The scaffold holds placeholders: replace every `TBD` and empty field
+(`title`, and `raw` on source pages) before committing, since `hyalo lint`
+flags empty lists but not `TBD`. Never Write over an existing page: `hyalo new` refuses one on purpose, so
 edit it instead. Edit prose with Edit, everything else through hyalo.
 `hyalo lint` must be clean before a commit.
 

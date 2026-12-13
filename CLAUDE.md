@@ -1,7 +1,8 @@
 # calculator-knowledgebase
 
 A wiki about the internals of HP's Saturn-based calculators (HP 48S/SX/G/GX,
-HP 49G, HP 38G, HP 39G, HP 40G) and the HP 42S: hardware, ROM behaviour,
+HP 49G, HP 38G, HP 39G, HP 40G), the HP 42S, 27S, 17B, 17BII, 28S and
+19BII: hardware, ROM behaviour,
 serial transfer protocols, file formats and existing emulators. Since
 2026-11-08 (owner) it also covers HP's MS-DOS palmtops (HP 100LX, 200LX):
 their serial and IR links, cables and the Filer protocol. Public,
@@ -96,7 +97,7 @@ against the hosting sites more often than needed.
 | --- | --- | --- |
 | `sources/` | `source` | One page per document: what it is, what it covers, reliability, where the useful parts are (page numbers). |
 | `hardware/` | `hardware` | One page per subsystem (saturn-cpu, memory-controller, io-ram, display, keyboard, timers, uart, interrupts, lewis, ...). |
-| `hardware/` | `model` | One page per calculator model (hp48sx, hp48gx, hp49g, hp38g, hp39g-40g, hp42s). |
+| `hardware/` | `model` | One page per calculator model (hp48sx, hp48gx, hp49g, hp38g, hp39g-40g, hp42s, hp28s, hp100lx-200lx, ...). |
 | `hardware/`, `protocols/` | `rom-behaviour` | What the ROM does, as observed or documented: system flags, command line, system RAM layout, RPL libraries and menus. |
 | `protocols/` | `protocol` | Kermit, the HP Kermit quirks and server commands, XModem and its HP variants, XSERV, IOPAR. |
 | `protocols/` | `file-format` | The HP object and binary file formats, ASCII transfer format, character set. |
@@ -114,7 +115,8 @@ against the hosting sites more often than needed.
 - Frontmatter per type is enforced by `.hyalo.toml` (`hyalo types list`,
   `hyalo types show <type>`). Common keys: `title`, `type`, `tags`, `status`
   (`stub|draft|reviewed`; questions `open|answered`; sources
-  `unread|skimmed|digested`), `sources` (list of `[[sources/...]]` links),
+  `unread|skimmed|digested`; decisions `proposed|accepted|superseded`;
+  synthesis and meta pages have none), `sources` (list of `[[sources/...]]` links),
   `models` (subset of `48sx, 48gx, 49g, 38g, 39g, 40g, 42s, 27s, 17b,
   17bii, 28s, 19bii, 100lx, 200lx`; which models a page covers goes here, never in a
   tag: no `48gx`, `hp48`, `hp49g` or `28s` tags). The type

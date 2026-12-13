@@ -34,6 +34,7 @@ sources:
   - "[[sources/hp17b-om]]"
   - "[[sources/hp17bii-om]]"
   - "[[sources/hp27s-om]]"
+  - "[[sources/pioneer-romdump]]"
 tags: [saturn, model, pioneer, clamshell, lewis, 71b, rom]
 ---
 
@@ -157,7 +158,7 @@ No download locations are recorded in this wiki.
 | 71B | b, c | a BASIC `PEEK$` loop sends the ROM to an HP-IL printer device, captured on a PC through an HP-IL interface (PIL-Box) ([[sources/emu71-manual]] 3) | none; Garnier offers images arguing HP published the source listings ([[sources/emu71-garnier]]); a compendium shares them for personal use ([[sources/hp71b-compendium]]) |
 | 28C | b, c | machine code typed in, IR printer output to an HP 48 with a binary-safe INPRT ([[sources/emu28-manual]], [[sources/emu42-pioneer-dump]] CLAMSHEL) | none |
 | 28S | b, c | as 28C (CLAMSHEL); needs a 48 with about 133 KB free, or in pieces | none |
-| 17B, 17BII, 27S, 42S | b, c | memory scanner plus IR, to an HP 48 ([[sources/emu42-pioneer-dump]] PIONEER; [[sources/pioneers-rom-dumping]]) | 42S: in 2004 HP was said to be "looking into" releasing it ([[sources/hpmuseum-forum]] F4); nothing followed |
+| 17B, 17BII, 27S, 42S | b, c | memory scanner plus IR, to an HP 48 ([[sources/emu42-pioneer-dump]] PIONEER; [[sources/pioneers-rom-dumping]]); or, with no second device, a program typed into the scanner that draws the ROM on the display for a phone camera to film, reported for one English 17BII only ([[sources/pioneer-romdump]]) | 42S: in 2004 HP was said to be "looking into" releasing it ([[sources/hpmuseum-forum]] F4); nothing followed |
 | 19BII | b | none without decapping: no memory scanner ([[sources/hpmuseum-forum]] F3) | images reached Gießelink from people at HP for an emulator project (F3) |
 | 19B | d | none known | none |
 | 18C | d | the bus is external, so a logic-analyser capture during the self-test could work (theory, F3) | none; Emu28's author has no image |

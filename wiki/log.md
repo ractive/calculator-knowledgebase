@@ -921,3 +921,7 @@ Added to hardware/ui-state: how the temporary environments tell the 48SX's and 4
 ## [2026-11-15] ingest | The interactive stack, object edits and the MatrixWriter in RAM
 
 Added to hardware/ui-state: the patterns of unnamed temporaries' types that tell the interactive stack, an object edited on the command line and the MatrixWriter apart, VISIT's name, the 49G MatrixWriter's names; observed in saturnus on ROMs J, R, 2.10 and 1.19-6.
+
+## [2026-12-13] ingest | pioneer-romdump: a Pioneer ROM filmed off the display
+
+Added a source page for a camera-based ROM read-out (a program typed into the memory scanner draws the ROM on the display; tested by its author on one English 64 KB 17BII) and cited it on hardware/saturn-models (ROM availability) and hardware/hp17bii (ROM sizes). README only; no hardware facts taken, as it draws on Emu42 source.

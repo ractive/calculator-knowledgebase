@@ -11,6 +11,7 @@ sources:
   - "[[sources/emu42-pioneer-dump]]"
   - "[[sources/emu42-changes]]"
   - "[[sources/pioneers-rom-dumping]]"
+  - "[[sources/pioneer-romdump]]"
 tags: [model, pioneer, lewis, keyboard]
 ---
 
@@ -53,6 +54,12 @@ Where that ROM sits is inferred: the 42S ROM's hook for a second ROM
 at #20000 fits it ([[hardware/saturn-models]]). How the 96 KB image is laid
 out as a file (one 96 KB file, or 64 KB plus 32 KB; packed or one nibble
 per byte) is open: [[questions/hp17b-international-rom-image]].
+
+An English 17BII read out in 2026 by filming its display gave 64 KB that
+pass the ROM's own checksums, SHA-1
+`cabaf2c5625402b5deb6bae7381a16c272c40d53`, in address order (reported in
+[[sources/pioneer-romdump]]; the image was not seen here). How to read a
+ROM out: [[hardware/saturn-models]] "ROM availability".
 
 The self-test pass message ends in "-E" on the units documented here
 ("OK-17B-E", "OK-17B II-E"); that the suffix marks the English ROM is a

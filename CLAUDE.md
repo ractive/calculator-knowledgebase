@@ -1,9 +1,10 @@
 # calculator-knowledgebase
 
-A wiki about the internals of HP's Saturn-based calculators (HP 48S/SX/G/GX,
-HP 49G, HP 38G, HP 39G, HP 40G), the HP 42S, 27S, 17B, 17BII, 28S and
-19BII: hardware, ROM behaviour,
-serial transfer protocols, file formats and existing emulators. Since
+A wiki about the internals of HP's Saturn-based calculators: the HP
+48S/SX/G/GX, 49G, 38G, 39G and 40G, and the Lewis-based HP 42S, 27S, 17B,
+17BII, 28S and 19BII (Lewis: a Saturn core with display driver and
+timers). It covers hardware, ROM behaviour, serial transfer protocols,
+file formats and existing emulators. Since
 2026-11-08 (owner) it also covers HP's MS-DOS palmtops (HP 100LX, 200LX):
 their serial and IR links, cables and the Filer protocol. Public,
 CC BY 4.0. It feeds saturnus (a clean-room Saturn emulator,
@@ -30,8 +31,10 @@ frontmatter, tags, links, moves, lint. Run it from the repository root;
 `hyalo read index.md`. Rename or move pages only with `hyalo mv` (it
 rewrites links). Create pages with `hyalo new --type <type> --file
 <dir>/<name>.md` (it scaffolds the type's required frontmatter from
-`.hyalo.toml`), or with Write if `hyalo new` cannot; edit prose with Edit,
-everything else through hyalo. `hyalo lint` must be clean before a commit.
+`.hyalo.toml`), or with Write for a file no `.hyalo.toml` type covers.
+Never Write over an existing page: `hyalo new` refuses one on purpose, so
+edit it instead. Edit prose with Edit, everything else through hyalo.
+`hyalo lint` must be clean before a commit.
 
 ## The clean-room rule
 

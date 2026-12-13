@@ -1,8 +1,10 @@
 # calculator-knowledgebase
 
-A wiki about the internals of HP's Saturn-based calculators (HP 48S/SX/G/GX,
-HP 49G, HP 38G, HP 39G, HP 40G) and the HP 42S: hardware, ROM behaviour,
-serial transfer protocols, file formats and existing emulators. Since
+A wiki about the internals of HP's Saturn-based calculators: the HP
+48S/SX/G/GX, 49G, 38G, 39G and 40G, and the Lewis-based HP 42S, 27S, 17B,
+17BII, 28S and 19BII (Lewis: a Saturn core with display driver and
+timers). It covers hardware, ROM behaviour, serial transfer protocols,
+file formats and existing emulators. Since
 2026-11-08 (owner) it also covers HP's MS-DOS palmtops (HP 100LX, 200LX):
 their serial and IR links, cables and the Filer protocol. Public,
 CC BY 4.0. It feeds saturnus (a clean-room Saturn emulator,
@@ -27,8 +29,12 @@ frontmatter, tags, links, moves, lint. Run it from the repository root;
 `.hyalo.toml` sets `dir = "wiki"`, so pass paths relative to `wiki/`
 (`hyalo read hardware/io-ram.md`). Orient with `hyalo summary`, then
 `hyalo read index.md`. Rename or move pages only with `hyalo mv` (it
-rewrites links). Create pages with Write, edit prose with Edit, everything
-else through hyalo. `hyalo lint` must be clean before a commit.
+rewrites links). Create pages with `hyalo new --type <type> --file
+<dir>/<name>.md` (it scaffolds the type's required frontmatter from
+`.hyalo.toml`), or with Write for a file no `.hyalo.toml` type covers.
+Never Write over an existing page: `hyalo new` refuses one on purpose, so
+edit it instead. Edit prose with Edit, everything else through hyalo.
+`hyalo lint` must be clean before a commit.
 
 ## The clean-room rule
 
@@ -51,17 +57,22 @@ implementations from it. Therefore:
 - Other source code with restrictive terms is not opened either. Three
   documented exceptions, all under the same rules (facts only, no code,
   no routine names, no layouts copied from it):
-  - The Conn4x sources (non-commercial licence), already read for the
-    XSERV and HP XModem facts because no prose specification exists.
+  - The Conn4x sources (non-commercial licence): read once for the XSERV
+    and HP XModem facts, because no prose specification exists; those
+    facts are in the wiki. This was a one-off and grants nothing further:
+    do not open them again, for these or other facts, without the owner's
+    go.
   - The owner's own HPComm/HPGComm source (GPL-2, 1999-2001, mainly
     written by the owner, with Mitch Davis and Colin Croft), which may be
     read for protocol and file-format facts, such as the 38G/39G
     directory file.
   - HP's Connectivity Pack for the HP 100LX (the PC programs, no source
-    code), statically analysed for interoperability facts about the
-    Filer protocol (owner, 2026-11-08). Cite it by program at most ("the
-    PC Filer", "the communications kernel"), never by routine or
-    address; no binaries in `raw/`.
+    code): statically analysed once for interoperability facts about the
+    Filer protocol (owner, 2026-11-08); those facts are in the wiki. This
+    was a one-off and grants nothing further: no new analysis of it
+    without the owner's go. Cite it by program at most ("the PC Filer",
+    "the communications kernel"), never by routine or address; no
+    binaries in `raw/`.
 - No ROM images, and no private material (other people's photographs of
   their calculators or manuals, local file paths, personal data).
 - The owner's (@ractive's) own photographs of the owner's calculators and printed
@@ -96,7 +107,7 @@ against the hosting sites more often than needed.
 | --- | --- | --- |
 | `sources/` | `source` | One page per document: what it is, what it covers, reliability, where the useful parts are (page numbers). |
 | `hardware/` | `hardware` | One page per subsystem (saturn-cpu, memory-controller, io-ram, display, keyboard, timers, uart, interrupts, lewis, ...). |
-| `hardware/` | `model` | One page per calculator model (hp48sx, hp48gx, hp49g, hp38g, hp39g-40g, hp42s). |
+| `hardware/` | `model` | One page per calculator model (hp48sx, hp48gx, hp49g, hp38g, hp39g-40g, hp42s, hp28s, hp100lx-200lx, ...). |
 | `hardware/`, `protocols/` | `rom-behaviour` | What the ROM does, as observed or documented: system flags, command line, system RAM layout, RPL libraries and menus. |
 | `protocols/` | `protocol` | Kermit, the HP Kermit quirks and server commands, XModem and its HP variants, XSERV, IOPAR. |
 | `protocols/` | `file-format` | The HP object and binary file formats, ASCII transfer format, character set. |
@@ -114,7 +125,8 @@ against the hosting sites more often than needed.
 - Frontmatter per type is enforced by `.hyalo.toml` (`hyalo types list`,
   `hyalo types show <type>`). Common keys: `title`, `type`, `tags`, `status`
   (`stub|draft|reviewed`; questions `open|answered`; sources
-  `unread|skimmed|digested`), `sources` (list of `[[sources/...]]` links),
+  `unread|skimmed|digested`; decisions `proposed|accepted|superseded`;
+  synthesis and meta pages have none), `sources` (list of `[[sources/...]]` links),
   `models` (subset of `48sx, 48gx, 49g, 38g, 39g, 40g, 42s, 27s, 17b,
   17bii, 28s, 19bii, 100lx, 200lx`; which models a page covers goes here, never in a
   tag: no `48gx`, `hp48`, `hp49g` or `28s` tags). The type

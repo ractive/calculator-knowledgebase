@@ -36,8 +36,8 @@ The scaffold holds placeholders: `TBD` strings (`title`; `raw` on source
 pages; `emulator` on emulator pages) and empty lists and values (`year`,
 `date`). Replace them all before committing: `hyalo lint` flags the empty
 ones but accepts `TBD`. Never Write over an existing page: `hyalo new`
-refuses one on purpose, so edit it instead. Edit prose with Edit, everything else through hyalo.
-`hyalo lint` must be clean before a commit.
+refuses one on purpose, so edit it instead. Edit prose with Edit,
+everything else through hyalo. `hyalo lint` must be clean before a commit.
 
 ## The clean-room rule
 

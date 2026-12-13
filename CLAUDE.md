@@ -28,8 +28,10 @@ frontmatter, tags, links, moves, lint. Run it from the repository root;
 `.hyalo.toml` sets `dir = "wiki"`, so pass paths relative to `wiki/`
 (`hyalo read hardware/io-ram.md`). Orient with `hyalo summary`, then
 `hyalo read index.md`. Rename or move pages only with `hyalo mv` (it
-rewrites links). Create pages with Write, edit prose with Edit, everything
-else through hyalo. `hyalo lint` must be clean before a commit.
+rewrites links). Create pages with `hyalo new --type <type> --file
+<dir>/<name>.md` (it scaffolds the type's required frontmatter from
+`.hyalo.toml`), or with Write if `hyalo new` cannot; edit prose with Edit,
+everything else through hyalo. `hyalo lint` must be clean before a commit.
 
 ## The clean-room rule
 
